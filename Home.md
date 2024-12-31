@@ -6,4 +6,4 @@ Published mods based on HamSandwich:
 
 Mods merged into HamSandwich:
 
-* [Loonyland Randomizer](https://github.com/AutomaticFrenzy/HamSandwich/tree/Loonyland-Randomizer) by Davedude, merged [2024-04-21](https://github.com/SpaceManiac/HamSandwich/commit/7fe2c86a55807fa9d0653452a0d9d0144f397c36), released in [v3.0 (2024-05-31)](https://github.com/SpaceManiac/HamSandwich/blob/master/docs/Changelog.md#v30-2024-05-31)
+* [Loonyland Randomizer](https://github.com/AutomaticFrenzy/HamSandwich/tree/Loonyland-Randomizer) by Davedude, merged [2024-04-21](https://github.com/SpaceManiac/HamSandwich/commit/7fe2c86a55807fa9d0653452a0d9d0144f397c36), released in [Loonyland v3.0 (2024-05-31)](https://github.com/SpaceManiac/HamSandwich/blob/master/docs/Changelog.md#v30-2024-05-31)
